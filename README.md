@@ -19,3 +19,7 @@ Este é um projeto de uma loja de cerâmicas atersanais fictícia, desenvolvido 
 ## Observações
 
 Este projeto foi desenvolvido com apoio didático do ChatGPT.
+
+## Acesse o projeto online 
+
+https://luaferreiraalves.github.io/ceramica-lunna/
